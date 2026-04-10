@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[![Tokscale Stats](https://tokscale.ai/api/embed/donghyeon-dev/svg)](https://tokscale.ai/u/donghyeon-dev)
 <!--
 **donghyeon-dev/donghyeon-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
